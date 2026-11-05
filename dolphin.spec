@@ -5,7 +5,7 @@
 
 Summary:	File manager for KDE focusing on usability
 Name:		dolphin
-Version:	26.08.2
+Version:	26.08.3
 Release:	%{?git:0.%{git}.}1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
@@ -63,7 +63,7 @@ BuildRequires:	plasma6-xdg-desktop-portal-kde
 %rename plasma6-dolphin
 
 %patchlist
-https://gitweb.frugalware.org/frugalware-current/raw/%{gitbranchd}/source/kde5/dolphin/allow-root.patch
+allow-root.patch
 dolphin-21.03.80-show-copyto-moveto-by-default.patch
 
 %description
