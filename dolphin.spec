@@ -172,7 +172,6 @@ based on %{name}.
 
 %files devel
 %_includedir/Dolphin
-%_includedir/dolphin_export.h
 %_includedir/dolphinvcs_export.h
 %_libdir/cmake/DolphinVcs
 %_libdir/*.so
